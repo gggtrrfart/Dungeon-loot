@@ -291,7 +291,7 @@ while True:
 
     if enemy['health'] < 1:
         print("You killed it!")
-        if inv[43] == "leather armor":
+        if inv[3] == "leather armor":
             health = 50
         elif inv[3] == "wood armor":
             health = 100
